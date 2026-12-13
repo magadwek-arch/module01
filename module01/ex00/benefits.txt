@@ -8,9 +8,7 @@ NOTES ON BENEFITS NOT INCLUDED IN THE TABLE
 
 - Towel Grant (§4, Galactic Mobility Office, €800 plus starter kit): NOT confirmed. Conditions are "annual household income below €60,000" and "application made within 3 months of moving in", for "Households that move their main residence to another planet". Your household income is not given in the files, and it is not stated explicitly that Magrathea is a different planet from Light City. If both are true, you would qualify. Please check your income and apply within 3 months of moving in.
 - Employer contribution (§6, your employer): NOT confirmed. The portal says only "Depending on the applicable company or collective agreement. Ask your human resources department." Eligibility depends on a document we do not have.
-- Young Traveller Grant (§2): NOT eligible (requires under 30 AND apprenticeship or vocational training).
-- Large Family Bonus (§3): NOT eligible (requires at least 3 dependent children and a youngest child under 2; you have two children aged 9 and 6).
-- Stellar Retirement Bonus (§7): NOT eligible (retired people over 65 moving to a smaller or adapted home).
+
 - "Family Mobility tax credit": does not exist in the portal.
 
 MISSING INFORMATION: your age, household income, the exact distance or planet change between Light City and Magrathea, and your company's agreement. The Work Mobility Pass assumes the move meets the ">70 km or another planet" condition, which is very likely given the two locations but is not stated explicitly.
